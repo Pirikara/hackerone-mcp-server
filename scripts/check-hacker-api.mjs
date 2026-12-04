@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { readFile, writeFile } from "node:fs/promises";
+import { load } from "cheerio";
 
 const documentationUrl = "https://api.hackerone.com/hacker-resources/";
 const snapshotUrl = new URL("../schemas/hacker-api-contract.json", import.meta.url);
@@ -33,15 +34,7 @@ const implementedEndpoints = [
 ].sort();
 
 function plainText(html) {
-  return html
-    .replace(/<[^>]*>/g, "")
-    .replace(/&amp;/g, "&")
-    .replace(/&lt;/g, "<")
-    .replace(/&gt;/g, ">")
-    .replace(/&quot;/g, '"')
-    .replace(/&#39;|&#x27;/g, "'")
-    .replace(/\s+/g, " ")
-    .trim();
+  return load(html, null, false).text().replace(/\s+/g, " ").trim();
 }
 
 function tableRows(section, label) {
