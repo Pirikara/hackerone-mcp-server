@@ -345,7 +345,7 @@ server.tool(
       ),
     impact: z
       .string()
-      .optional()
+      .min(1)
       .describe("Impact statement — what an attacker can achieve"),
     severity_rating: severityEnum
       .optional()

@@ -1,0 +1,496 @@
+[
+  {
+    "endpoint": "DELETE /hackers/report_intents/{id}",
+    "parameters": [
+      {
+        "name": "id",
+        "in": "path",
+        "type": "string",
+        "required": true
+      }
+    ],
+    "enumValues": []
+  },
+  {
+    "endpoint": "DELETE /hackers/report_intents/{report_intent_id}/attachments/{id}",
+    "parameters": [
+      {
+        "name": "report_intent_id",
+        "in": "path",
+        "type": "integer",
+        "required": true
+      },
+      {
+        "name": "id",
+        "in": "path",
+        "type": "integer",
+        "required": true
+      }
+    ],
+    "enumValues": []
+  },
+  {
+    "endpoint": "GET /hackers/hacktivity",
+    "parameters": [
+      {
+        "name": "queryString",
+        "in": "path",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "sort",
+        "in": "query",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "page[number]",
+        "in": "query",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "page[size]",
+        "in": "query",
+        "type": "integer",
+        "required": false
+      }
+    ],
+    "enumValues": [
+      {
+        "name": "sort",
+        "value": "latest_disclosable_activity_at"
+      },
+      {
+        "name": "sort",
+        "value": "-latest_disclosable_activity_at"
+      },
+      {
+        "name": "sort",
+        "value": "disclosed_at"
+      },
+      {
+        "name": "sort",
+        "value": "-disclosed_at"
+      },
+      {
+        "name": "sort",
+        "value": "total_awarded_amount"
+      },
+      {
+        "name": "sort",
+        "value": "-total_awarded_amount"
+      },
+      {
+        "name": "sort",
+        "value": "votes"
+      },
+      {
+        "name": "sort",
+        "value": "-votes"
+      }
+    ]
+  },
+  {
+    "endpoint": "GET /hackers/me/reports",
+    "parameters": [
+      {
+        "name": "page[number]",
+        "in": "query",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "page[size]",
+        "in": "query",
+        "type": "integer",
+        "required": false
+      }
+    ],
+    "enumValues": []
+  },
+  {
+    "endpoint": "GET /hackers/payments/balance",
+    "parameters": [],
+    "enumValues": []
+  },
+  {
+    "endpoint": "GET /hackers/payments/earnings",
+    "parameters": [
+      {
+        "name": "page[number]",
+        "in": "query",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "page[size]",
+        "in": "query",
+        "type": "integer",
+        "required": false
+      }
+    ],
+    "enumValues": []
+  },
+  {
+    "endpoint": "GET /hackers/payments/payouts",
+    "parameters": [
+      {
+        "name": "page[number]",
+        "in": "query",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "page[size]",
+        "in": "query",
+        "type": "integer",
+        "required": false
+      }
+    ],
+    "enumValues": []
+  },
+  {
+    "endpoint": "GET /hackers/programs",
+    "parameters": [
+      {
+        "name": "page[number]",
+        "in": "query",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "page[size]",
+        "in": "query",
+        "type": "integer",
+        "required": false
+      }
+    ],
+    "enumValues": []
+  },
+  {
+    "endpoint": "GET /hackers/programs/{handle}",
+    "parameters": [
+      {
+        "name": "handle",
+        "in": "path",
+        "type": "string",
+        "required": true
+      }
+    ],
+    "enumValues": []
+  },
+  {
+    "endpoint": "GET /hackers/programs/{handle}/scope_exclusions",
+    "parameters": [
+      {
+        "name": "handle",
+        "in": "path",
+        "type": "string",
+        "required": true
+      }
+    ],
+    "enumValues": []
+  },
+  {
+    "endpoint": "GET /hackers/programs/{handle}/structured_scopes",
+    "parameters": [
+      {
+        "name": "handle",
+        "in": "path",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "filter[id__gt]",
+        "in": "query",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "filter[created_at__gt]",
+        "in": "query",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "filter[updated_at__gt]",
+        "in": "query",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "page[number]",
+        "in": "query",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "page[size]",
+        "in": "query",
+        "type": "integer",
+        "required": false
+      }
+    ],
+    "enumValues": []
+  },
+  {
+    "endpoint": "GET /hackers/programs/{handle}/weaknesses",
+    "parameters": [
+      {
+        "name": "handle",
+        "in": "path",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "page[number]",
+        "in": "query",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "page[size]",
+        "in": "query",
+        "type": "integer",
+        "required": false
+      }
+    ],
+    "enumValues": []
+  },
+  {
+    "endpoint": "GET /hackers/report_intents",
+    "parameters": [],
+    "enumValues": []
+  },
+  {
+    "endpoint": "GET /hackers/report_intents/{id}",
+    "parameters": [
+      {
+        "name": "id",
+        "in": "path",
+        "type": "string",
+        "required": true
+      }
+    ],
+    "enumValues": []
+  },
+  {
+    "endpoint": "GET /hackers/report_intents/{report_intent_id}/attachments",
+    "parameters": [
+      {
+        "name": "report_intent_id",
+        "in": "path",
+        "type": "integer",
+        "required": true
+      }
+    ],
+    "enumValues": []
+  },
+  {
+    "endpoint": "GET /hackers/reports/{id}",
+    "parameters": [
+      {
+        "name": "id",
+        "in": "path",
+        "type": "integer",
+        "required": true
+      }
+    ],
+    "enumValues": []
+  },
+  {
+    "endpoint": "PATCH /hackers/report_intents/{id}",
+    "parameters": [
+      {
+        "name": "data",
+        "in": "body",
+        "type": "object",
+        "required": true
+      },
+      {
+        "name": "» type",
+        "in": "body",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "» attributes",
+        "in": "body",
+        "type": "object",
+        "required": true
+      },
+      {
+        "name": "»» description",
+        "in": "body",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "id",
+        "in": "path",
+        "type": "string",
+        "required": true
+      }
+    ],
+    "enumValues": []
+  },
+  {
+    "endpoint": "POST /hackers/report_intents",
+    "parameters": [
+      {
+        "name": "data",
+        "in": "body",
+        "type": "object",
+        "required": true
+      },
+      {
+        "name": "» type",
+        "in": "body",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "» attributes",
+        "in": "body",
+        "type": "object",
+        "required": true
+      },
+      {
+        "name": "»» team_handle",
+        "in": "body",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "»» description",
+        "in": "body",
+        "type": "string",
+        "required": true
+      }
+    ],
+    "enumValues": []
+  },
+  {
+    "endpoint": "POST /hackers/report_intents/{id}/submit",
+    "parameters": [
+      {
+        "name": "id",
+        "in": "path",
+        "type": "string",
+        "required": true
+      }
+    ],
+    "enumValues": []
+  },
+  {
+    "endpoint": "POST /hackers/report_intents/{report_intent_id}/attachments",
+    "parameters": [
+      {
+        "name": "files[]",
+        "in": "body",
+        "type": "[string]",
+        "required": false
+      },
+      {
+        "name": "report_intent_id",
+        "in": "path",
+        "type": "integer",
+        "required": true
+      }
+    ],
+    "enumValues": []
+  },
+  {
+    "endpoint": "POST /hackers/reports",
+    "parameters": [
+      {
+        "name": "data",
+        "in": "body",
+        "type": "object",
+        "required": true
+      },
+      {
+        "name": "» type",
+        "in": "body",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "» attributes",
+        "in": "body",
+        "type": "object",
+        "required": true
+      },
+      {
+        "name": "»» team_handle",
+        "in": "body",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "»» title",
+        "in": "body",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "»» vulnerability_information",
+        "in": "body",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "»» impact",
+        "in": "body",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "»» severity_rating",
+        "in": "body",
+        "type": "severity-ratings",
+        "required": false
+      },
+      {
+        "name": "»» weakness_id",
+        "in": "body",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "»» structured_scope_id",
+        "in": "body",
+        "type": "integer",
+        "required": false
+      }
+    ],
+    "enumValues": [
+      {
+        "name": "» type",
+        "value": "report"
+      },
+      {
+        "name": "»» severity_rating",
+        "value": "none"
+      },
+      {
+        "name": "»» severity_rating",
+        "value": "low"
+      },
+      {
+        "name": "»» severity_rating",
+        "value": "medium"
+      },
+      {
+        "name": "»» severity_rating",
+        "value": "high"
+      },
+      {
+        "name": "»» severity_rating",
+        "value": "critical"
+      }
+    ]
+  }
+]

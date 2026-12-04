@@ -4,6 +4,8 @@ on:
   push:
   pull_request:
   workflow_dispatch:
+  schedule:
+    - cron: '17 3 * * 1'
 
 permissions:
   contents: read
@@ -33,3 +35,6 @@ jobs:
 
       - name: Build and test
         run: npm test
+
+      - name: Check current HackerOne Hacker API documentation
+        run: npm run check:api

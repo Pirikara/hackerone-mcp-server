@@ -667,7 +667,7 @@ export async function submitReport(opts: {
   program_handle: string;
   title: string;
   vulnerability_information: string;
-  impact?: string;
+  impact: string;
   severity_rating?: string;
   weakness_id?: string;
   structured_scope_id?: string;
@@ -676,8 +676,8 @@ export async function submitReport(opts: {
     team_handle: opts.program_handle,
     title: opts.title,
     vulnerability_information: opts.vulnerability_information,
+    impact: opts.impact,
   };
-  if (opts.impact) attributes.impact = opts.impact;
   if (opts.severity_rating) attributes.severity_rating = opts.severity_rating;
   if (opts.weakness_id) attributes.weakness_id = Number(opts.weakness_id);
   if (opts.structured_scope_id)

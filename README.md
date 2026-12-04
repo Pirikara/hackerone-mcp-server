@@ -160,6 +160,12 @@ Show my recent earnings, my payout history, and current balance.
 - Respects documented rate limits (reads 600/min, writes 25/20s, structured scopes 50/min) with retry, exponential backoff, and `Retry-After` handling
 - 60-second response cache to reduce redundant API calls, invalidated on writes
 
+### API compatibility checks
+
+`npm run check:api` fetches HackerOne's current [Hacker Resources](https://api.hackerone.com/hacker-resources/) and [Hacker Reference](https://api.hackerone.com/hacker-reference/) documentation. It compares all documented Hacker API endpoints, request parameters, enum values, and response type fields with the reviewed snapshots in `schemas/`. CI runs the check on pushes, pull requests, and weekly. When HackerOne changes its documentation, the check fails so the implementation can be reviewed before refreshing the snapshots with `npm run check:api -- --update`.
+
+The check follows HackerOne's published documentation pages because a stable, official raw OpenAPI download URL is not linked from those pages. It detects documented schema changes; it does not verify account-specific submission requirements or execute authenticated API writes.
+
 ### Notes on API coverage
 
 - `search_reports` filters client-side. `GET /hackers/me/reports` documents only `page[number]`/`page[size]` — it has no server-side filters, and filter params sent to it are silently ignored.

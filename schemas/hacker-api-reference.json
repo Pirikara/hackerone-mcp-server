@@ -1,0 +1,2202 @@
+[
+  {
+    "type": "activity",
+    "attributes": [
+      {
+        "name": "id",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "type",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "attributes",
+        "type": "object",
+        "required": true
+      },
+      {
+        "name": "» report_id",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "» message",
+        "type": "string¦null",
+        "required": true
+      },
+      {
+        "name": "» internal",
+        "type": "boolean",
+        "required": true
+      },
+      {
+        "name": "» created_at",
+        "type": "string(date-time)",
+        "required": true
+      },
+      {
+        "name": "» updated_at",
+        "type": "string(date-time)",
+        "required": true
+      },
+      {
+        "name": "relationships",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "» actor",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "»» data",
+        "type": "any",
+        "required": false
+      }
+    ],
+    "enumValues": []
+  },
+  {
+    "type": "address",
+    "attributes": [
+      {
+        "name": "id",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "type",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "attributes",
+        "type": "object",
+        "required": true
+      },
+      {
+        "name": "» name",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "» street",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "» city",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "» postal_code",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "» state",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "» country",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "» tshirt_size",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "» phone_number",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "» created_at",
+        "type": "string(date-time)",
+        "required": true
+      }
+    ],
+    "enumValues": [
+      {
+        "name": "type",
+        "value": "address"
+      },
+      {
+        "name": "tshirt_size",
+        "value": "M_Small"
+      },
+      {
+        "name": "tshirt_size",
+        "value": "M_Medium"
+      },
+      {
+        "name": "tshirt_size",
+        "value": "M_Large"
+      },
+      {
+        "name": "tshirt_size",
+        "value": "M_XLarge"
+      },
+      {
+        "name": "tshirt_size",
+        "value": "M_XXLarge"
+      },
+      {
+        "name": "tshirt_size",
+        "value": "W_Small"
+      },
+      {
+        "name": "tshirt_size",
+        "value": "W_Medium"
+      },
+      {
+        "name": "tshirt_size",
+        "value": "W_Large"
+      },
+      {
+        "name": "tshirt_size",
+        "value": "W_XLarge"
+      },
+      {
+        "name": "tshirt_size",
+        "value": "W_XXLarge"
+      }
+    ]
+  },
+  {
+    "type": "attachment",
+    "attributes": [
+      {
+        "name": "id",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "type",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "attributes",
+        "type": "object",
+        "required": true
+      },
+      {
+        "name": "» file_name",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "» content_type",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "» file_size",
+        "type": "integer",
+        "required": true
+      },
+      {
+        "name": "» expiring_url",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "» created_at",
+        "type": "string(date-time)",
+        "required": true
+      }
+    ],
+    "enumValues": [
+      {
+        "name": "type",
+        "value": "attachment"
+      }
+    ]
+  },
+  {
+    "type": "bounty",
+    "attributes": [
+      {
+        "name": "id",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "type",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "attributes",
+        "type": "object",
+        "required": true
+      },
+      {
+        "name": "» amount",
+        "type": "string¦null",
+        "required": false
+      },
+      {
+        "name": "» bonus_amount",
+        "type": "string¦null",
+        "required": false
+      },
+      {
+        "name": "» awarded_amount",
+        "type": "string¦null",
+        "required": false
+      },
+      {
+        "name": "» awarded_bonus_amount",
+        "type": "string¦null",
+        "required": false
+      },
+      {
+        "name": "» awarded_currency",
+        "type": "string¦null",
+        "required": false
+      },
+      {
+        "name": "» created_at",
+        "type": "string(date-time)",
+        "required": true
+      },
+      {
+        "name": "relationships",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "» report",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "»» data",
+        "type": "report",
+        "required": false
+      },
+      {
+        "name": "» awarded_user",
+        "type": "object¦null",
+        "required": false
+      },
+      {
+        "name": "»» data",
+        "type": "user",
+        "required": false
+      }
+    ],
+    "enumValues": [
+      {
+        "name": "type",
+        "value": "bounty"
+      }
+    ]
+  },
+  {
+    "type": "earning",
+    "attributes": [
+      {
+        "name": "id",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "type",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "attributes",
+        "type": "object",
+        "required": true
+      },
+      {
+        "name": "» amount",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "relationships",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "» team",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "»» data",
+        "type": "program",
+        "required": false
+      },
+      {
+        "name": "» bounty",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "»» data",
+        "type": "bounty",
+        "required": false
+      },
+      {
+        "name": "» pentester",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "»» data",
+        "type": "pentester",
+        "required": false
+      },
+      {
+        "name": "» report_retest_user",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "»» data",
+        "type": "report-retest-user",
+        "required": false
+      }
+    ],
+    "enumValues": [
+      {
+        "name": "type",
+        "value": "earning-bounty-earned"
+      },
+      {
+        "name": "type",
+        "value": "earning-retest-completed"
+      },
+      {
+        "name": "type",
+        "value": "earning-pentest-completed"
+      }
+    ]
+  },
+  {
+    "type": "group",
+    "attributes": [
+      {
+        "name": "id",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "type",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "attributes",
+        "type": "object",
+        "required": true
+      },
+      {
+        "name": "» name",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "» permissions",
+        "type": "[string]",
+        "required": true
+      },
+      {
+        "name": "» created_at",
+        "type": "string(date-time)",
+        "required": true
+      }
+    ],
+    "enumValues": [
+      {
+        "name": "type",
+        "value": "group"
+      }
+    ]
+  },
+  {
+    "type": "hacktivity_item",
+    "attributes": [
+      {
+        "name": "id",
+        "type": "integer",
+        "required": true
+      },
+      {
+        "name": "type",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "attributes",
+        "type": "object",
+        "required": true
+      },
+      {
+        "name": "» title",
+        "type": "string¦null",
+        "required": false
+      },
+      {
+        "name": "» substate",
+        "type": "report-states¦null",
+        "required": false
+      },
+      {
+        "name": "» url",
+        "type": "string(url)¦null",
+        "required": false
+      },
+      {
+        "name": "» disclosed_at",
+        "type": "string(date-time)¦null",
+        "required": false
+      },
+      {
+        "name": "» submitted_at",
+        "type": "string(date-time)¦null",
+        "required": false
+      },
+      {
+        "name": "» disclosed",
+        "type": "boolean",
+        "required": true
+      },
+      {
+        "name": "» cve_ids",
+        "type": "[string]¦null",
+        "required": false
+      },
+      {
+        "name": "» cwe",
+        "type": "string¦null",
+        "required": false
+      },
+      {
+        "name": "» severity_rating",
+        "type": "string¦null",
+        "required": false
+      },
+      {
+        "name": "» votes",
+        "type": "integer¦null",
+        "required": false
+      },
+      {
+        "name": "» total_awarded_amount",
+        "type": "integer¦null",
+        "required": false
+      },
+      {
+        "name": "» latest_disclosable_action",
+        "type": "string¦null",
+        "required": false
+      },
+      {
+        "name": "» latest_disclosable_activity_at",
+        "type": "string(date-time)¦null",
+        "required": false
+      },
+      {
+        "name": "relationships",
+        "type": "object",
+        "required": true
+      },
+      {
+        "name": "» report_generated_content",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "»» data",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "»»» id",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "»»» type",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "»»» attributes",
+        "type": "object",
+        "required": true
+      },
+      {
+        "name": "»»»» hacktivity_summary",
+        "type": "string¦null",
+        "required": true
+      },
+      {
+        "name": "» reporter",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "»» data",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "»»» type",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "»»» attributes",
+        "type": "object",
+        "required": true
+      },
+      {
+        "name": "»»»» name",
+        "type": "string¦null",
+        "required": false
+      },
+      {
+        "name": "»»»» username",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "» program",
+        "type": "object",
+        "required": true
+      },
+      {
+        "name": "»» data",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "»»» type",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "»»» attributes",
+        "type": "object",
+        "required": true
+      },
+      {
+        "name": "»»»» handle",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "»»»» offers_bounties",
+        "type": "boolean¦null",
+        "required": false
+      },
+      {
+        "name": "»»»» url",
+        "type": "string(url)¦null",
+        "required": false
+      }
+    ],
+    "enumValues": [
+      {
+        "name": "type",
+        "value": "hacktivity_item"
+      },
+      {
+        "name": "severity_rating",
+        "value": "None"
+      },
+      {
+        "name": "severity_rating",
+        "value": "Low"
+      },
+      {
+        "name": "severity_rating",
+        "value": "Medium"
+      },
+      {
+        "name": "severity_rating",
+        "value": "High"
+      },
+      {
+        "name": "severity_rating",
+        "value": "Critical"
+      },
+      {
+        "name": "type",
+        "value": "report_generated_content"
+      },
+      {
+        "name": "type",
+        "value": "user"
+      },
+      {
+        "name": "type",
+        "value": "program"
+      }
+    ]
+  },
+  {
+    "type": "links",
+    "attributes": [
+      {
+        "name": "attributes",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "» prev",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "» self",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "» next",
+        "type": "string",
+        "required": false
+      }
+    ],
+    "enumValues": []
+  },
+  {
+    "type": "payout",
+    "attributes": [
+      {
+        "name": "amount",
+        "type": "number",
+        "required": false
+      },
+      {
+        "name": "paid_out_at",
+        "type": "string(date-time)",
+        "required": false
+      },
+      {
+        "name": "reference",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "payout_provider",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "status",
+        "type": "string",
+        "required": false
+      }
+    ],
+    "enumValues": []
+  },
+  {
+    "type": "pentest",
+    "attributes": [
+      {
+        "name": "id",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "type",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "attributes",
+        "type": "object",
+        "required": true
+      },
+      {
+        "name": "» name",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "» description",
+        "type": "string",
+        "required": true
+      }
+    ],
+    "enumValues": [
+      {
+        "name": "type",
+        "value": "pentest"
+      }
+    ]
+  },
+  {
+    "type": "pentester",
+    "attributes": [
+      {
+        "name": "id",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "type",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "attributes",
+        "type": "object",
+        "required": true
+      },
+      {
+        "name": "» amount",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "» completed_at",
+        "type": "string(date-time)",
+        "required": false
+      },
+      {
+        "name": "relationships",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "» pentest",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "»» data",
+        "type": "pentest",
+        "required": false
+      }
+    ],
+    "enumValues": [
+      {
+        "name": "type",
+        "value": "pentester"
+      }
+    ]
+  },
+  {
+    "type": "program",
+    "attributes": [
+      {
+        "name": "id",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "type",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "attributes",
+        "type": "object",
+        "required": true
+      },
+      {
+        "name": "» handle",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "» name",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "» currency",
+        "type": "string¦null",
+        "required": true
+      },
+      {
+        "name": "» policy",
+        "type": "string¦null",
+        "required": true
+      },
+      {
+        "name": "» profile_picture",
+        "type": "string(uri)",
+        "required": true
+      },
+      {
+        "name": "» submission_state",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "» triage_active",
+        "type": "boolean¦null",
+        "required": true
+      },
+      {
+        "name": "» state",
+        "type": "string¦null",
+        "required": true
+      },
+      {
+        "name": "» started_accepting_at",
+        "type": "string(date-time)¦null",
+        "required": true
+      },
+      {
+        "name": "» number_of_reports_for_user",
+        "type": "integer¦null",
+        "required": true
+      },
+      {
+        "name": "» number_of_valid_reports_for_user",
+        "type": "integer¦null",
+        "required": true
+      },
+      {
+        "name": "» bounty_earned_for_user",
+        "type": "number¦null",
+        "required": true
+      },
+      {
+        "name": "» last_invitation_accepted_at_for_user",
+        "type": "string(date-time)¦null",
+        "required": true
+      },
+      {
+        "name": "» bookmarked",
+        "type": "boolean¦null",
+        "required": true
+      },
+      {
+        "name": "» allows_bounty_splitting",
+        "type": "boolean¦null",
+        "required": true
+      },
+      {
+        "name": "» offers_bounties",
+        "type": "boolean¦null",
+        "required": true
+      },
+      {
+        "name": "» open_scope",
+        "type": "boolean¦null",
+        "required": true
+      },
+      {
+        "name": "» fast_payments",
+        "type": "boolean¦null",
+        "required": true
+      },
+      {
+        "name": "» gold_standard_safe_harbor",
+        "type": "boolean¦null",
+        "required": true
+      },
+      {
+        "name": "relationships",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "» structured_scopes",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "»» data",
+        "type": "[structured-scope]",
+        "required": false
+      }
+    ],
+    "enumValues": [
+      {
+        "name": "type",
+        "value": "program"
+      }
+    ]
+  },
+  {
+    "type": "program_small",
+    "attributes": [
+      {
+        "name": "id",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "type",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "attributes",
+        "type": "object",
+        "required": true
+      },
+      {
+        "name": "» handle",
+        "type": "string",
+        "required": true
+      }
+    ],
+    "enumValues": [
+      {
+        "name": "type",
+        "value": "program"
+      }
+    ]
+  },
+  {
+    "type": "report",
+    "attributes": [
+      {
+        "name": "id",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "type",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "attributes",
+        "type": "object",
+        "required": true
+      },
+      {
+        "name": "» title",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "» vulnerability_information",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "» state",
+        "type": "report-states",
+        "required": true
+      },
+      {
+        "name": "» created_at",
+        "type": "string(date-time)",
+        "required": true
+      },
+      {
+        "name": "» submitted_at",
+        "type": "string(date-time)¦null",
+        "required": false
+      },
+      {
+        "name": "» triaged_at",
+        "type": "string(date-time)¦null",
+        "required": true
+      },
+      {
+        "name": "» closed_at",
+        "type": "string(date-time)¦null",
+        "required": true
+      },
+      {
+        "name": "» last_reporter_activity_at",
+        "type": "string(date-time)¦null",
+        "required": true
+      },
+      {
+        "name": "» first_program_activity_at",
+        "type": "string(date-time)¦null",
+        "required": true
+      },
+      {
+        "name": "» last_program_activity_at",
+        "type": "string(date-time)¦null",
+        "required": true
+      },
+      {
+        "name": "» last_activity_at",
+        "type": "string(date-time)¦null",
+        "required": true
+      },
+      {
+        "name": "» last_public_activity_at",
+        "type": "string(date-time)¦null",
+        "required": true
+      },
+      {
+        "name": "» bounty_awarded_at",
+        "type": "string(date-time)¦null",
+        "required": true
+      },
+      {
+        "name": "» swag_awarded_at",
+        "type": "string(date-time)¦null",
+        "required": true
+      },
+      {
+        "name": "» disclosed_at",
+        "type": "string(date-time)¦null",
+        "required": true
+      },
+      {
+        "name": "» reporter_agreed_on_going_public_at",
+        "type": "string(date-time)¦null",
+        "required": true
+      },
+      {
+        "name": "» cve_ids",
+        "type": "[string]",
+        "required": false
+      },
+      {
+        "name": "relationships",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "» program",
+        "type": "object",
+        "required": true
+      },
+      {
+        "name": "»» data",
+        "type": "program_small",
+        "required": false
+      },
+      {
+        "name": "» attachments",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "»» data",
+        "type": "[attachment]",
+        "required": false
+      },
+      {
+        "name": "» swag",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "»» data",
+        "type": "[swag]",
+        "required": false
+      },
+      {
+        "name": "» weakness",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "»» data",
+        "type": "weakness",
+        "required": false
+      },
+      {
+        "name": "» structured_scope",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "»» data",
+        "type": "structured-scope",
+        "required": false
+      },
+      {
+        "name": "» severity",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "»» data",
+        "type": "severity",
+        "required": false
+      },
+      {
+        "name": "» reporter",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "»» data",
+        "type": "user",
+        "required": false
+      },
+      {
+        "name": "» activities",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "»» data",
+        "type": "[activity]",
+        "required": false
+      },
+      {
+        "name": "» bounties",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "»» data",
+        "type": "[bounty]",
+        "required": false
+      },
+      {
+        "name": "» summaries",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "»» data",
+        "type": "[report-summary]",
+        "required": false
+      }
+    ],
+    "enumValues": [
+      {
+        "name": "type",
+        "value": "report"
+      }
+    ]
+  },
+  {
+    "type": "report_generated_content",
+    "attributes": [
+      {
+        "name": "id",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "type",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "attributes",
+        "type": "object",
+        "required": true
+      },
+      {
+        "name": "» hacktivity_summary",
+        "type": "string¦null",
+        "required": true
+      }
+    ],
+    "enumValues": []
+  },
+  {
+    "type": "report-intent",
+    "attributes": [
+      {
+        "name": "id",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "type",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "attributes",
+        "type": "object",
+        "required": true
+      },
+      {
+        "name": "» title",
+        "type": "string¦null",
+        "required": false
+      },
+      {
+        "name": "» description",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "» state",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "» has_failing_jobs",
+        "type": "boolean",
+        "required": true
+      },
+      {
+        "name": "» has_canceled_jobs",
+        "type": "boolean",
+        "required": true
+      },
+      {
+        "name": "» job_status_by_type",
+        "type": "object",
+        "required": true
+      },
+      {
+        "name": "» metadata",
+        "type": "object",
+        "required": true
+      },
+      {
+        "name": "relationships",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "» program",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "»» data",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "»»» id",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "»»» type",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "» report",
+        "type": "object¦null",
+        "required": false
+      },
+      {
+        "name": "»» data",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "»»» id",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "»»» type",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "» attachments",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "»» data",
+        "type": "[attachment]",
+        "required": false
+      }
+    ],
+    "enumValues": [
+      {
+        "name": "type",
+        "value": "report-intent"
+      },
+      {
+        "name": "state",
+        "value": "pending"
+      },
+      {
+        "name": "state",
+        "value": "ready_to_submit"
+      },
+      {
+        "name": "state",
+        "value": "submitted"
+      },
+      {
+        "name": "type",
+        "value": "program"
+      },
+      {
+        "name": "type",
+        "value": "report"
+      }
+    ]
+  },
+  {
+    "type": "report-retest",
+    "attributes": [
+      {
+        "name": "id",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "type",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "attributes",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "relationships",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "» report",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "»» data",
+        "type": "report",
+        "required": false
+      }
+    ],
+    "enumValues": [
+      {
+        "name": "type",
+        "value": "report-retest"
+      }
+    ]
+  },
+  {
+    "type": "report-retest-user",
+    "attributes": [
+      {
+        "name": "id",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "type",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "attributes",
+        "type": "object",
+        "required": true
+      },
+      {
+        "name": "» completed_at",
+        "type": "string(date-time)",
+        "required": false
+      },
+      {
+        "name": "relationships",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "» report_retest",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "»» data",
+        "type": "report-retest",
+        "required": false
+      }
+    ],
+    "enumValues": [
+      {
+        "name": "type",
+        "value": "report-retest-user"
+      }
+    ]
+  },
+  {
+    "type": "report-states",
+    "attributes": [
+      {
+        "name": "report-states",
+        "type": "string",
+        "required": false
+      }
+    ],
+    "enumValues": [
+      {
+        "name": "report-states",
+        "value": "new"
+      },
+      {
+        "name": "report-states",
+        "value": "pending-program-review"
+      },
+      {
+        "name": "report-states",
+        "value": "triaged"
+      },
+      {
+        "name": "report-states",
+        "value": "needs-more-info"
+      },
+      {
+        "name": "report-states",
+        "value": "resolved"
+      },
+      {
+        "name": "report-states",
+        "value": "not-applicable"
+      },
+      {
+        "name": "report-states",
+        "value": "informative"
+      },
+      {
+        "name": "report-states",
+        "value": "duplicate"
+      },
+      {
+        "name": "report-states",
+        "value": "spam"
+      },
+      {
+        "name": "report-states",
+        "value": "retesting"
+      }
+    ]
+  },
+  {
+    "type": "report-summary",
+    "attributes": [
+      {
+        "name": "id",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "type",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "attributes",
+        "type": "object",
+        "required": true
+      },
+      {
+        "name": "» content",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "» category",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "» created_at",
+        "type": "string(date-time)",
+        "required": true
+      },
+      {
+        "name": "» updated_at",
+        "type": "string(date-time)",
+        "required": true
+      },
+      {
+        "name": "relationships",
+        "type": "object",
+        "required": true
+      },
+      {
+        "name": "» user",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "»» data",
+        "type": "user",
+        "required": false
+      }
+    ],
+    "enumValues": [
+      {
+        "name": "type",
+        "value": "report-summary"
+      },
+      {
+        "name": "category",
+        "value": "researcher"
+      },
+      {
+        "name": "category",
+        "value": "team"
+      },
+      {
+        "name": "category",
+        "value": "triage"
+      }
+    ]
+  },
+  {
+    "type": "scope-exclusion",
+    "attributes": [
+      {
+        "name": "id",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "type",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "attributes",
+        "type": "object",
+        "required": true
+      },
+      {
+        "name": "» category",
+        "type": "string¦null",
+        "required": false
+      },
+      {
+        "name": "» details",
+        "type": "string¦null",
+        "required": false
+      },
+      {
+        "name": "» created_at",
+        "type": "string(date-time)",
+        "required": false
+      },
+      {
+        "name": "» updated_at",
+        "type": "string(date-time)",
+        "required": false
+      }
+    ],
+    "enumValues": [
+      {
+        "name": "type",
+        "value": "scope-exclusion"
+      }
+    ]
+  },
+  {
+    "type": "severity",
+    "attributes": [
+      {
+        "name": "id",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "type",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "attributes",
+        "type": "object",
+        "required": true
+      },
+      {
+        "name": "» rating",
+        "type": "severity-ratings",
+        "required": true
+      },
+      {
+        "name": "» author_type",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "» user_id",
+        "type": "integer",
+        "required": true
+      },
+      {
+        "name": "» score",
+        "type": "number¦null",
+        "required": false
+      },
+      {
+        "name": "» attack_vector",
+        "type": "string¦null",
+        "required": false
+      },
+      {
+        "name": "» attack_complexity",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "» privileges_required",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "» user_interaction",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "» scope",
+        "type": "string¦null",
+        "required": false
+      },
+      {
+        "name": "» confidentiality",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "» integrity",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "» availability",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "» created_at",
+        "type": "string(date-time)",
+        "required": true
+      }
+    ],
+    "enumValues": [
+      {
+        "name": "type",
+        "value": "severity"
+      },
+      {
+        "name": "author_type",
+        "value": "User"
+      },
+      {
+        "name": "author_type",
+        "value": "Team"
+      },
+      {
+        "name": "attack_vector",
+        "value": "network"
+      },
+      {
+        "name": "attack_vector",
+        "value": "adjacent"
+      },
+      {
+        "name": "attack_vector",
+        "value": "local"
+      },
+      {
+        "name": "attack_vector",
+        "value": "physical"
+      },
+      {
+        "name": "attack_complexity",
+        "value": "low"
+      },
+      {
+        "name": "attack_complexity",
+        "value": "high"
+      },
+      {
+        "name": "privileges_required",
+        "value": "none"
+      },
+      {
+        "name": "privileges_required",
+        "value": "low"
+      },
+      {
+        "name": "privileges_required",
+        "value": "high"
+      },
+      {
+        "name": "user_interaction",
+        "value": "none"
+      },
+      {
+        "name": "user_interaction",
+        "value": "required"
+      },
+      {
+        "name": "scope",
+        "value": "unchanged"
+      },
+      {
+        "name": "scope",
+        "value": "changed"
+      },
+      {
+        "name": "confidentiality",
+        "value": "none"
+      },
+      {
+        "name": "confidentiality",
+        "value": "low"
+      },
+      {
+        "name": "confidentiality",
+        "value": "high"
+      },
+      {
+        "name": "integrity",
+        "value": "none"
+      },
+      {
+        "name": "integrity",
+        "value": "low"
+      },
+      {
+        "name": "integrity",
+        "value": "high"
+      },
+      {
+        "name": "availability",
+        "value": "none"
+      },
+      {
+        "name": "availability",
+        "value": "low"
+      },
+      {
+        "name": "availability",
+        "value": "high"
+      }
+    ]
+  },
+  {
+    "type": "severity-ratings",
+    "attributes": [
+      {
+        "name": "severity-ratings",
+        "type": "string",
+        "required": false
+      }
+    ],
+    "enumValues": [
+      {
+        "name": "severity-ratings",
+        "value": "none"
+      },
+      {
+        "name": "severity-ratings",
+        "value": "low"
+      },
+      {
+        "name": "severity-ratings",
+        "value": "medium"
+      },
+      {
+        "name": "severity-ratings",
+        "value": "high"
+      },
+      {
+        "name": "severity-ratings",
+        "value": "critical"
+      }
+    ]
+  },
+  {
+    "type": "structured-scope",
+    "attributes": [
+      {
+        "name": "id",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "type",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "attributes",
+        "type": "object",
+        "required": true
+      },
+      {
+        "name": "» asset_identifier",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "» asset_type",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "» eligible_for_bounty",
+        "type": "boolean",
+        "required": true
+      },
+      {
+        "name": "» eligible_for_submission",
+        "type": "boolean",
+        "required": true
+      },
+      {
+        "name": "» instruction",
+        "type": "string¦null",
+        "required": false
+      },
+      {
+        "name": "» confidentiality_requirement",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "» integrity_requirement",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "» availability_requirement",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "» max_severity",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "» created_at",
+        "type": "string(date-time)",
+        "required": true
+      },
+      {
+        "name": "» updated_at",
+        "type": "string(date-time)",
+        "required": true
+      },
+      {
+        "name": "» reference",
+        "type": "string¦null",
+        "required": false
+      }
+    ],
+    "enumValues": [
+      {
+        "name": "type",
+        "value": "structured-scope"
+      },
+      {
+        "name": "confidentiality_requirement",
+        "value": "none"
+      },
+      {
+        "name": "confidentiality_requirement",
+        "value": "low"
+      },
+      {
+        "name": "confidentiality_requirement",
+        "value": "medium"
+      },
+      {
+        "name": "confidentiality_requirement",
+        "value": "high"
+      },
+      {
+        "name": "integrity_requirement",
+        "value": "none"
+      },
+      {
+        "name": "integrity_requirement",
+        "value": "low"
+      },
+      {
+        "name": "integrity_requirement",
+        "value": "medium"
+      },
+      {
+        "name": "integrity_requirement",
+        "value": "high"
+      },
+      {
+        "name": "availability_requirement",
+        "value": "none"
+      },
+      {
+        "name": "availability_requirement",
+        "value": "low"
+      },
+      {
+        "name": "availability_requirement",
+        "value": "medium"
+      },
+      {
+        "name": "availability_requirement",
+        "value": "high"
+      },
+      {
+        "name": "max_severity",
+        "value": "none"
+      },
+      {
+        "name": "max_severity",
+        "value": "low"
+      },
+      {
+        "name": "max_severity",
+        "value": "medium"
+      },
+      {
+        "name": "max_severity",
+        "value": "high"
+      },
+      {
+        "name": "max_severity",
+        "value": "critical"
+      }
+    ]
+  },
+  {
+    "type": "swag",
+    "attributes": [
+      {
+        "name": "id",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "type",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "attributes",
+        "type": "object",
+        "required": true
+      },
+      {
+        "name": "» sent",
+        "type": "boolean",
+        "required": true
+      },
+      {
+        "name": "» created_at",
+        "type": "string(data-time)",
+        "required": true
+      },
+      {
+        "name": "relationships",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "» user",
+        "type": "object",
+        "required": true
+      },
+      {
+        "name": "»» data",
+        "type": "user",
+        "required": false
+      },
+      {
+        "name": "» address",
+        "type": "object",
+        "required": true
+      },
+      {
+        "name": "»» data",
+        "type": "address¦null",
+        "required": false
+      }
+    ],
+    "enumValues": [
+      {
+        "name": "type",
+        "value": "swag"
+      }
+    ]
+  },
+  {
+    "type": "user",
+    "attributes": [
+      {
+        "name": "id",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "type",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "attributes",
+        "type": "object",
+        "required": true
+      },
+      {
+        "name": "» disabled",
+        "type": "boolean",
+        "required": true
+      },
+      {
+        "name": "» username",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "» name",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "» profile_picture",
+        "type": "object",
+        "required": true
+      },
+      {
+        "name": "»» 62x62",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "»» 82x82",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "»» 110x110",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "»» 260x260",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "» bio",
+        "type": "string¦null",
+        "required": false
+      },
+      {
+        "name": "» website",
+        "type": "string¦null",
+        "required": false
+      },
+      {
+        "name": "» location",
+        "type": "string¦null",
+        "required": false
+      },
+      {
+        "name": "» reputation",
+        "type": "number¦null",
+        "required": false
+      },
+      {
+        "name": "» signal",
+        "type": "number¦null",
+        "required": false
+      },
+      {
+        "name": "» impact",
+        "type": "number¦null",
+        "required": false
+      },
+      {
+        "name": "» hackerone_triager",
+        "type": "boolean¦null",
+        "required": false
+      },
+      {
+        "name": "» created_at",
+        "type": "string(date-time)",
+        "required": true
+      },
+      {
+        "name": "relationships",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "» participating_programs",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "»» data",
+        "type": "[object]",
+        "required": false
+      }
+    ],
+    "enumValues": [
+      {
+        "name": "type",
+        "value": "user"
+      }
+    ]
+  },
+  {
+    "type": "weakness",
+    "attributes": [
+      {
+        "name": "id",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "type",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "attributes",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "» name",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "» description",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "» external_id",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "» created_at",
+        "type": "string(date-time)",
+        "required": true
+      }
+    ],
+    "enumValues": [
+      {
+        "name": "type",
+        "value": "weakness"
+      }
+    ]
+  }
+]
